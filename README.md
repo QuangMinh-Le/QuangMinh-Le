@@ -1,12 +1,10 @@
 # 💆‍♂️🏖 Quang Minh Le
 <br>
 
-**`Full-stack web & app developer, Music Lover (Play Coding like guitar)`**
+**`🔍 Data Analyst | Data Engineer | Cloud Architect | AI/ML 🖥️`**
 <br>
 
-🔍 Data Analyst | Data Engineer | Cloud Architect | AI/ML 🖥️
-
-Hi, I'm Quang Minh Le! 👋
+Hi, I'm Minh! 👋
 
 I'm a Computer Science graduate based in Montreal with a passion for Data Engineering, Artificial Intelligence, and building scalable automation systems. My technical background spans software development, cloud infrastructure, and applied machine learning—driven by a love for turning messy, complex raw data into clean, actionable pipelines.
 
