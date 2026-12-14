@@ -1,30 +1,24 @@
 # 💆‍♂️🏖 Quang Minh Le
 <br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F75C7E&width=435&lines=Full-stack+web+%26+app+developer;4+years+of+coding+experience;UX%2FUI+Enthousiast)](https://git.io/typing-svg)
-
 **`Full-stack web & app developer, Music Lover (Play Coding like guitar)`**
 <br>
 
-🔍 Passionate Computer Science Student | Aspiring Data Analyst | Full-Stack Web Developer 🖥️
+🔍 Data Analyst | Data Engineer | Cloud Architect | AI/ML 🖥️
 
-👋 Hello, I'm Minh! Welcome to my Github profile. I'm a computer science student with an insatiable curiosity for data analysis and a flair for crafting stunning front-end web experiences. If you're looking for someone who's enthusiastic about data, loves building full-stack web applications, and has a soft spot for creating beautiful UIs, you've come to the right place.
+Hi, I'm Quang Minh Le! 👋
 
-📊 Data Enthusiast 📈
-I'm on a mission to unravel the world of data analysis. My thirst for knowledge drives me to explore data's hidden insights and unlock its potential to make informed decisions. Whether it's data visualization, statistical analysis, or machine learning, I'm eager to dive in and discover more.
+I'm a Computer Science graduate based in Montreal with a passion for Data Engineering, Artificial Intelligence, and building scalable automation systems. My technical background spans software development, cloud infrastructure, and applied machine learning—driven by a love for turning messy, complex raw data into clean, actionable pipelines.
 
-💻 Full-Stack Web Developer 🌐
-With a strong foundation in web development, I'm proficient in building robust, end-to-end solutions. From designing responsive and eye-catching user interfaces with ReactJS and JavaScript to handling server-side logic, I embrace the challenges of full-stack development with enthusiasm.
+What I love working on:
 
-✨ Crafting Beautiful Front-Ends ✨
-The front-end is where the magic happens. I take pride in creating visually appealing, user-friendly interfaces that not only look good but also provide a seamless user experience. Design isn't just about aesthetics; it's about solving problems and enhancing usability.
+Data Engineering & Automation: Designing end-to-end ETL workflows, validating large-scale datasets, and replacing repetitive manual processes with reliable Python and SQL pipelines.
 
-🚀 Let's Connect and Collaborate 🚀
-I'm always open to connecting with fellow data enthusiasts, web developers, and anyone who shares a passion for technology. Whether it's discussing data analysis techniques, collaborating on web projects, or simply exchanging ideas, I'm eager to connect and learn from each other.
+AI & Deep Learning: Fine-tuning Large Language Models (such as Llama, Mistral, and BERT) using techniques like QLoRA, and building neural networks in PyTorch for specialized tasks like signal denoising and classification.
 
-📚 Lifelong Learner 🌟
-In the world of technology, staying up-to-date is crucial. I'm committed to continuous learning, exploring new tools and technologies to stay at the forefront of the ever-evolving tech landscape.
+Full-Stack & Cloud: Deploying containerized web applications and APIs with Docker, Kubernetes, PostgreSQL, and modern JavaScript frameworks.
 
+Always exploring new ways to bridge data architecture and intelligent models. Feel free to explore my repositories or connect!
 ---
 
 ### 🧰 Languages and Tools
